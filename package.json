@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "axios": "^0.27.2",
+    "dotenv": "^17.2.3",
+    "jspdf": "^3.0.4",
+    "mssql": "^12.2.0",
+    "perfect-scrollbar": "^1.5.6",
+    "process": "^0.11.10",
+    "react-router-dom": "^6.30.2",
+    "validator": "^13.15.23"
+  },
+  "name": "cnpm-shopping-master",
+  "private": true,
+  "scripts": {
+    "e2e": "playwright test",
+    "test:usability": "node Non-functional-Testing/usability-test.js",
+    "test:performance": "artillery run Non-functional-Testing/performance-test/performance-test.yml",
+    "test": "react-scripts test",
+    "server": "cd server_app && npm run start",
+    "client": "cd client_app && npm start",
+    "admin": "cd admin_app && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\" \"npm run admin\""
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0",
+    "@playwright/test": "^1.44.0"
+  }
+}
